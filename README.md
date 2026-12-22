@@ -13,7 +13,7 @@
   set -eu
   url=https://github.com/po1onius/rattle-release/releases/download/v2026.12.22
   curl -fLO "$url/rattle-linux-x86-64-v3"
-  curl -fLO "$url/SHA256SUMS"
+  curl -fL "$url/SHA256SUMS?download=1" -o SHA256SUMS
   sha256sum -c SHA256SUMS
   chmod +x rattle-linux-x86-64-v3
   ./rattle-linux-x86-64-v3 --help
